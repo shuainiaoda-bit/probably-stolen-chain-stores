@@ -2,7 +2,9 @@
 
 《深空当铺：可能是偷的》的直营连锁经营 Mod，作者：是大帅鸟。
 
-当前版本为 **0.1.9 开发预览版**，适配 Junker 更新（**1.0.1.5 / Build 27316719**）。使用官方 ModReflect 和可选 Mod 服务接口。
+当前版本为 **0.1.10 开发预览版**，适配游戏（**1.0.2.2 / Build 27617545**）。使用官方 ModReflect 和可选 Mod 服务接口。
+
+游戏正式版和公开测试版（open_beta）均为 1.0.2.2。0.1.10 补充了这个版本的兼容声明，保留原有支持列表。玩法、权限和存档格式保持不变。
 
 ## 0.1.8 字号与门店管理
 
@@ -26,7 +28,7 @@ English: The same package supports public Build26525552 and open_beta Build26772
 
 ## 下载与安装
 
-从 [Releases](https://github.com/shuainiaoda-bit/probably-stolen-chain-stores/releases) 下载 `ChainStores-0.1.9.zip`。先备份存档并退出游戏，再将包内的 `ChainStores` 文件夹放入游戏目录的 `Mods` 文件夹，在游戏原生 Mod 菜单启用。同一 Mod 只启用一个来源；从工坊版切换时先停用工坊版。更新时替换原安装文件，保留游戏存档。
+从 [Releases](https://github.com/shuainiaoda-bit/probably-stolen-chain-stores/releases) 下载 `ChainStores-0.1.10.zip`。先备份存档并退出游戏，再将包内的 `ChainStores` 文件夹放入游戏目录的 `Mods` 文件夹，在游戏原生 Mod 菜单启用。同一 Mod 只启用一个来源；从工坊版切换时先停用工坊版。更新时替换原安装文件，保留游戏存档。
 
 买下原店后，点击主界面上方“连锁经营”，考察并租赁或买下店面。新店首次转入至少 10000 信用点，招聘一名交易员后开业。进入门店搬货、装修和设置买卖类别，睡前管理后点击“下一天”结算。
 
@@ -50,9 +52,9 @@ English: The same package supports public Build26525552 and open_beta Build26772
 
 ## English
 
-Chain Stores adds directly operated branches to Probably Stolen. Version **0.1.5** supports game **1.0.0.15 and 1.0.0.16** with the official ModReflect and optional-mod service APIs.
+Chain Stores adds directly operated branches to Probably Stolen. Version **0.1.10** supports game **1.0.2.2** with the official ModReflect and optional-mod service APIs.
 
-Download `ChainStores-0.1.9.zip` from Releases. Back up your save, exit the game and copy the included `ChainStores` folder into the game's `Mods` directory. Enable it in the native Mod menu. Use one installation source at a time. Replace the installed files when updating and retain your game saves.
+Download `ChainStores-0.1.10.zip` from Releases. Back up your save, exit the game and copy the included `ChainStores` folder into the game's `Mods` directory. Enable it in the native Mod menu. Use one installation source at a time. Replace the installed files when updating and retain your game saves.
 
 After buying the original shop, open Chain Management, inspect premises, rent or buy a branch, transfer at least 10000 credits and hire a trader. Visit branches to move stock, decorate and set trading policies. Complete management before advancing to the next day. Branches have independent cash, inventory, staff and faction reputations. Includes ordinary native customers, six original customers, upgrades and showcases. Supports all 11 game languages.
 
